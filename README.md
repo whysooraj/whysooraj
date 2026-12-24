@@ -4,19 +4,7 @@
 
 ### hey, i'm sooraj.
 
-CS student @ SRM University-AP.
-I build software, developer tools and systems.
-
-Interested in backend engineering, web development, developer infrastructure and understanding how things work under the hood.
-
-<sub><code>currently open to SWE / web development opportunities.</code></sub>
-
----
-
-### currently building
-
-- **ag-pi** <sub><code>private</code></sub> — policy-enforced, sandboxed coding agent runtime and evaluation harness in TypeScript (execution, loop recovery, telemetry, replay).
-- **[dev-context](https://github.com/whysooraj/dev-context)** — local-first development context engine and stdio MCP server for coding agents.
+CS student @ SRM University-AP. i build software, developer tools, and systems — mostly backend engineering, web apps, and developer infrastructure that stays simple under the hood.
 
 ---
 
@@ -25,20 +13,11 @@ Interested in backend engineering, web development, developer infrastructure and
 <table>
   <tr>
     <td width="32%">
-      <b>ag-pi</b> <sub><code>private</code></sub><br>
-      <sub><code>typescript · sandbox · agents</code></sub>
-    </td>
-    <td width="68%">
-      policy-enforced coding agent runtime and harness built for reliable execution, recovery, and trajectory replay.
-    </td>
-  </tr>
-  <tr>
-    <td>
       <b><a href="https://github.com/whysooraj/dev-context">dev-context</a></b><br>
       <sub><code>python · mcp · stdio</code></sub>
     </td>
-    <td>
-      local-first context engine and cross-agent session handoff for Claude Code, Codex, and Cursor.
+    <td width="68%">
+      sub-second context engine and stdio MCP server for cross-agent session handoff (<code>dc resume</code>) across Claude Code, Cursor, Codex, and Antigravity.
     </td>
   </tr>
   <tr>
@@ -47,7 +26,7 @@ Interested in backend engineering, web development, developer infrastructure and
       <sub><code>node.js · proxy · oauth</code></sub>
     </td>
     <td>
-      zero-dependency local proxy translating Anthropic API calls to Gemini CLI Google OAuth sessions.
+      zero-dependency local proxy translating Claude Code's Anthropic API calls to Gemini CLI Google OAuth sessions.
     </td>
   </tr>
   <tr>
@@ -56,7 +35,7 @@ Interested in backend engineering, web development, developer infrastructure and
       <sub><code>python · cli · local ai</code></sub>
     </td>
     <td>
-      sub-35ms local file organizer that categorizes cluttered folders without cloud uploads.
+      sub-35ms local file organizer using a non-autoregressive decision engine with zero cloud uploads.
     </td>
   </tr>
   <tr>
@@ -65,7 +44,16 @@ Interested in backend engineering, web development, developer infrastructure and
       <sub><code>next.js · react · tailwind · gemini</code></sub>
     </td>
     <td>
-      connects to the Spotify Web API to analyze your taste and generate shareable AI roast cards · <a href="https://spoti-roast.vercel.app">live</a>.
+      Spotify Web API OAuth app that analyzes your listening taste and renders shareable OG roast cards · <a href="https://spoti-roast.vercel.app">live</a>.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>ag-pi</b> <sub><code>private</code></sub><br>
+      <sub><code>typescript · bwrap · agents</code></sub>
+    </td>
+    <td>
+      sandboxed coding agent runtime with <code>bubblewrap</code> shell isolation, <code>/proc/self/fd</code> + <code>O_NOFOLLOW</code> filesystem guards, loop recovery, and JSONL replay.
     </td>
   </tr>
 </table>
@@ -75,19 +63,21 @@ Interested in backend engineering, web development, developer infrastructure and
 ### toolbox
 
 <p align="center">
-  <img src="assets/toolbox.svg" alt="typescript, javascript, python, react, next.js, node.js, tailwind css, sqlite, git, linux, mcp, github, vercel" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/toolbox-light.svg" />
+    <img alt="typescript, javascript, python, react, next.js, node.js, tailwind css, sqlite, git, linux, mcp" src="assets/toolbox.svg" width="100%" />
+  </picture>
 </p>
 
 ---
 
 ### beyond the terminal
 
-when i'm not coding:
-
-- ♟ chess
-- 🎧 music and headphones
-- 🎮 video games
-- ⌨ mechanical keyboards and gadgets
+- **chess** — playing on [chess.com/member/whysooraj](https://www.chess.com/member/whysooraj), blunders included.
+- **headphones** — almost always on; taking them off feels like a system shutdown.
+- **games** — all three Marvel's Spider-Man games, obviously.
+- **hardware** — mechanical keyboards and small desk gadgets.
 
 ---
 
