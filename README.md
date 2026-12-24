@@ -1,39 +1,32 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="whysooraj banner" width="100%" />
+  <img src="assets/banner.svg" alt="whysooraj — software, developer tools and systems" width="100%" />
 </p>
 
 <table>
   <tr>
-    <td width="110" valign="middle" align="center">
-      <img src="assets/mark.svg" alt="whysooraj spider mark" width="88" />
+    <td width="62%" valign="middle">
+      <h3>hey, i'm sooraj.</h3>
+      <p>
+        CS student @ SRM University-AP.<br>
+        I build software, developer tools and systems.
+      </p>
+      <p>
+        Interested in backend engineering, web development, developer infrastructure and understanding how things work under the hood.
+      </p>
+      <p><sub><code>currently open to SWE / web development opportunities.</code></sub></p>
     </td>
-    <td valign="middle" align="center">
-      <img src="assets/spidey.svg" alt="colored ascii spider-man" width="260" />
+    <td width="38%" valign="middle" align="center">
+      <img src="assets/spidey.svg" alt="colored ascii spider-man mask" width="245" />
     </td>
   </tr>
 </table>
-
-### introduction
-
-```text
-hey, i'm sooraj.
-
-CS student @ SRM University-AP.
-I build software, developer tools and systems.
-
-Interested in backend engineering, web development,
-developer infrastructure and understanding how
-things work under the hood.
-
-currently open to SWE / web development opportunities.
-```
 
 ---
 
 ### currently building
 
-- **[ag-pi](https://github.com/whysooraj/ag-pi)** — engineering harness focused on execution, tool orchestration, and recovery.
-- **[dev-context](https://github.com/whysooraj/dev-context)** — persistent project memory and structured session handoffs for coding agents.
+- **ag-pi** <sub><code>private</code></sub> — policy-enforced, sandboxed coding agent runtime and evaluation harness in TypeScript (execution, loop recovery, telemetry, replay).
+- **[dev-context](https://github.com/whysooraj/dev-context)** — local-first development context engine and stdio MCP server for coding agents.
 
 ---
 
@@ -41,24 +34,49 @@ currently open to SWE / web development opportunities.
 
 <table>
   <tr>
-    <td width="30%"><b><a href="https://github.com/whysooraj/ag-pi">ag-pi</a></b><br><sub><code>typescript · cli · agents</code></sub></td>
-    <td width="70%">engineering harness for reliable execution and recovery across long-running coding tasks.</td>
+    <td width="32%">
+      <b>ag-pi</b> <sub><code>private</code></sub><br>
+      <sub><code>typescript · sandbox · agents</code></sub>
+    </td>
+    <td width="68%">
+      policy-enforced coding agent runtime and harness built for reliable execution, recovery, and trajectory replay.
+    </td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/whysooraj/dev-context">dev-context</a></b><br><sub><code>node · sqlite · fts5 · mcp</code></sub></td>
-    <td>persistent context layer with decision logs and full-text search so agents never start blind.</td>
+    <td>
+      <b><a href="https://github.com/whysooraj/dev-context">dev-context</a></b><br>
+      <sub><code>python · mcp · stdio</code></sub>
+    </td>
+    <td>
+      local-first context engine and cross-agent session handoff for Claude Code, Codex, and Cursor.
+    </td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/whysooraj/CodeWeaver">CodeWeaver</a></b><br><sub><code>node · proxy · apis</code></sub></td>
-    <td>API compatibility proxy bridging different model providers and client tool schemas.</td>
+    <td>
+      <b><a href="https://github.com/whysooraj/CodeWeaver">CodeWeaver</a></b><br>
+      <sub><code>node.js · proxy · oauth</code></sub>
+    </td>
+    <td>
+      zero-dependency local proxy translating Anthropic API calls to Gemini CLI Google OAuth sessions.
+    </td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/whysooraj/laya-file-organizer">Laya</a></b><br><sub><code>python · desktop · cli</code></sub></td>
-    <td>local-first file organizer that categorizes cluttered folders in sub-35ms without cloud uploads.</td>
+    <td>
+      <b><a href="https://github.com/whysooraj/laya-file-organizer">Laya</a></b><br>
+      <sub><code>python · cli · local ai</code></sub>
+    </td>
+    <td>
+      sub-35ms local file organizer that categorizes cluttered folders without cloud uploads.
+    </td>
   </tr>
   <tr>
-    <td><b><a href="https://spoti-roast.vercel.app">Spotify Roaster</a></b><br><sub><code>react · spotify api · llm</code></sub></td>
-    <td>connects to your listening history and generates sharp, shareable roasts of your music taste.</td>
+    <td>
+      <b><a href="https://github.com/whysooraj/spotify-roaster">Spotify Roaster</a></b><br>
+      <sub><code>next.js · react · tailwind · gemini</code></sub>
+    </td>
+    <td>
+      connects to the Spotify Web API to analyze your taste and generate shareable AI roast cards · <a href="https://spoti-roast.vercel.app">live</a>.
+    </td>
   </tr>
 </table>
 
@@ -66,7 +84,20 @@ currently open to SWE / web development opportunities.
 
 ### toolbox
 
-`typescript` · `javascript` · `python` · `react` · `node.js` · `sqlite` · `git` · `linux`
+<table>
+  <tr>
+    <td width="28%"><sub><code>languages</code></sub></td>
+    <td><code>typescript</code> · <code>javascript</code> · <code>python</code> · <code>sql</code></td>
+  </tr>
+  <tr>
+    <td><sub><code>web &amp; runtime</code></sub></td>
+    <td><code>react</code> · <code>next.js</code> · <code>node.js</code> · <code>tailwind css</code></td>
+  </tr>
+  <tr>
+    <td><sub><code>systems &amp; tooling</code></sub></td>
+    <td><code>git</code> · <code>linux</code> · <code>mcp</code> · <code>oauth</code> · <code>rest apis</code></td>
+  </tr>
+</table>
 
 ---
 
@@ -84,12 +115,10 @@ currently open to SWE / web development opportunities.
 
 when i'm not coding:
 
-```text
-♟ chess
-🎧 music and headphones
-🎮 video games
-⌨ mechanical keyboards and gadgets
-```
+- ♟ chess
+- 🎧 music and headphones
+- 🎮 video games
+- ⌨ mechanical keyboards and gadgets
 
 ---
 
@@ -99,4 +128,7 @@ when i'm not coding:
 
 ---
 
-<sub>with great code comes great responsibility.<br>— sooraj</sub>
+<p align="left">
+  <img src="assets/mark.svg" alt="" width="15" valign="middle" />
+  &nbsp;<sub>with great code comes great responsibility. — sooraj</sub>
+</p>
