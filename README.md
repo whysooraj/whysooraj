@@ -2,24 +2,14 @@
   <img src="assets/banner.svg" alt="whysooraj — software, developer tools and systems" width="100%" />
 </p>
 
-<table>
-  <tr>
-    <td width="62%" valign="middle">
-      <h3>hey, i'm sooraj.</h3>
-      <p>
-        CS student @ SRM University-AP.<br>
-        I build software, developer tools and systems.
-      </p>
-      <p>
-        Interested in backend engineering, web development, developer infrastructure and understanding how things work under the hood.
-      </p>
-      <p><sub><code>currently open to SWE / web development opportunities.</code></sub></p>
-    </td>
-    <td width="38%" valign="middle" align="center">
-      <img src="assets/spidey.svg" alt="colored ascii spider-man mask" width="245" />
-    </td>
-  </tr>
-</table>
+### hey, i'm sooraj.
+
+CS student @ SRM University-AP.
+I build software, developer tools and systems.
+
+Interested in backend engineering, web development, developer infrastructure and understanding how things work under the hood.
+
+<sub><code>currently open to SWE / web development opportunities.</code></sub>
 
 ---
 
