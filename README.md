@@ -84,29 +84,8 @@
 
 ### toolbox
 
-<table>
-  <tr>
-    <td width="28%"><sub><code>languages</code></sub></td>
-    <td><code>typescript</code> · <code>javascript</code> · <code>python</code> · <code>sql</code></td>
-  </tr>
-  <tr>
-    <td><sub><code>web &amp; runtime</code></sub></td>
-    <td><code>react</code> · <code>next.js</code> · <code>node.js</code> · <code>tailwind css</code></td>
-  </tr>
-  <tr>
-    <td><sub><code>systems &amp; tooling</code></sub></td>
-    <td><code>git</code> · <code>linux</code> · <code>mcp</code> · <code>oauth</code> · <code>rest apis</code></td>
-  </tr>
-</table>
-
----
-
-### github activity
-
-<p align="left">
-  <a href="https://github.com/whysooraj">
-    <img src="https://ghchart.rshah.org/dc2626/whysooraj" alt="whysooraj github contribution graph" width="100%" />
-  </a>
+<p align="center">
+  <img src="assets/toolbox.svg" alt="typescript, javascript, python, react, next.js, node.js, tailwind css, sqlite, git, linux, mcp, github, vercel" width="100%" />
 </p>
 
 ---
