@@ -3,8 +3,8 @@
     <clipPath id="clip"><rect width="900" height="260" rx="12" ry="12"/></clipPath>
     <linearGradient id="scrimX" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#0B0D0F" stop-opacity="0.98"/>
-      <stop offset="44%" stop-color="#0B0D0F" stop-opacity="0.90"/>
-      <stop offset="72%" stop-color="#0B0D0F" stop-opacity="0.50"/>
+      <stop offset="48%" stop-color="#0B0D0F" stop-opacity="0.90"/>
+      <stop offset="74%" stop-color="#0B0D0F" stop-opacity="0.50"/>
       <stop offset="100%" stop-color="#0B0D0F" stop-opacity="0.28"/>
     </linearGradient>
     <linearGradient id="scrimY" x1="0" y1="0" x2="0" y2="1">
@@ -30,33 +30,19 @@
     <!-- Bottom-right canonical domain watermark -->
     <text x="854" y="230" text-anchor="end" fill="#929292" opacity="0.85" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.8">sooraj.fun</text>
 
-    <!-- Left editorial typography stack -->
-    <g transform="translate(48, 52)">
-      <!-- Eyebrow -->
-      <g transform="translate(0, 0)">
-        <g transform="translate(0, -10.5) scale(0.52)">
-          <path d="M5.00,0.00h1.00v1.00h-1.00zM13.00,0.00h1.00v1.00h-1.00zM4.00,1.00h1.00v1.00h-1.00zM14.00,1.00h1.00v1.00h-1.00zM1.00,2.00h1.00v1.00h-1.00zM4.00,2.00h1.00v1.00h-1.00zM14.00,2.00h1.00v1.00h-1.00zM17.00,2.00h1.00v1.00h-1.00zM1.00,3.00h1.00v1.00h-1.00zM3.00,3.00h1.00v1.00h-1.00zM15.00,3.00h1.00v1.00h-1.00zM17.00,3.00h1.00v1.00h-1.00zM0.00,4.00h2.00v1.00h-2.00zM3.00,4.00h2.00v1.00h-2.00zM14.00,4.00h2.00v1.00h-2.00zM17.00,4.00h2.00v1.00h-2.00zM0.00,5.00h2.00v1.00h-2.00zM3.00,5.00h2.00v1.00h-2.00zM14.00,5.00h2.00v1.00h-2.00zM17.00,5.00h2.00v1.00h-2.00zM0.00,6.00h2.00v1.00h-2.00zM4.00,6.00h1.00v1.00h-1.00zM14.00,6.00h1.00v1.00h-1.00zM17.00,6.00h2.00v1.00h-2.00zM0.00,7.00h4.00v1.00h-4.00zM5.00,7.00h2.00v1.00h-2.00zM8.00,7.00h3.00v1.00h-3.00zM12.00,7.00h2.00v1.00h-2.00zM15.00,7.00h4.00v1.00h-4.00zM0.00,8.00h2.00v1.00h-2.00zM7.00,8.00h5.00v1.00h-5.00zM17.00,8.00h2.00v1.00h-2.00zM6.00,9.00h1.00v1.00h-1.00zM8.00,9.00h3.00v1.00h-3.00zM12.00,9.00h1.00v1.00h-1.00zM4.00,10.00h2.00v1.00h-2.00zM7.00,10.00h5.00v1.00h-5.00zM13.00,10.00h2.00v1.00h-2.00zM1.00,11.00h1.00v1.00h-1.00zM3.00,11.00h1.00v1.00h-1.00zM6.00,11.00h1.00v1.00h-1.00zM8.00,11.00h3.00v1.00h-3.00zM12.00,11.00h1.00v1.00h-1.00zM15.00,11.00h1.00v1.00h-1.00zM17.00,11.00h1.00v1.00h-1.00zM1.00,12.00h2.00v1.00h-2.00zM6.00,12.00h1.00v1.00h-1.00zM8.00,12.00h3.00v1.00h-3.00zM12.00,12.00h1.00v1.00h-1.00zM16.00,12.00h2.00v1.00h-2.00zM1.00,13.00h2.00v1.00h-2.00zM6.00,13.00h1.00v1.00h-1.00zM8.00,13.00h3.00v1.00h-3.00zM12.00,13.00h1.00v1.00h-1.00zM16.00,13.00h2.00v1.00h-2.00zM1.00,14.00h2.00v1.00h-2.00zM6.00,14.00h1.00v1.00h-1.00zM9.00,14.00h1.00v1.00h-1.00zM12.00,14.00h1.00v1.00h-1.00zM16.00,14.00h2.00v1.00h-2.00zM1.00,15.00h2.00v1.00h-2.00zM6.00,15.00h1.00v1.00h-1.00zM12.00,15.00h1.00v1.00h-1.00zM16.00,15.00h2.00v1.00h-2.00zM1.00,16.00h2.00v1.00h-2.00zM6.00,16.00h1.00v1.00h-1.00zM12.00,16.00h1.00v1.00h-1.00zM16.00,16.00h2.00v1.00h-2.00zM2.00,17.00h1.00v1.00h-1.00zM6.00,17.00h1.00v1.00h-1.00zM12.00,17.00h1.00v1.00h-1.00zM16.00,17.00h1.00v1.00h-1.00zM2.00,18.00h1.00v1.00h-1.00zM6.00,18.00h1.00v1.00h-1.00zM12.00,18.00h1.00v1.00h-1.00zM16.00,18.00h1.00v1.00h-1.00zM3.00,19.00h1.00v1.00h-1.00zM7.00,19.00h1.00v1.00h-1.00zM11.00,19.00h1.00v1.00h-1.00zM15.00,19.00h1.00v1.00h-1.00zM3.00,20.00h1.00v1.00h-1.00zM7.00,20.00h1.00v1.00h-1.00zM11.00,20.00h1.00v1.00h-1.00zM15.00,20.00h1.00v1.00h-1.00zM4.00,21.00h1.00v1.00h-1.00zM7.00,21.00h1.00v1.00h-1.00zM11.00,21.00h1.00v1.00h-1.00zM14.00,21.00h1.00v1.00h-1.00zM7.00,22.00h1.00v1.00h-1.00zM11.00,22.00h1.00v1.00h-1.00zM7.00,23.00h1.00v1.00h-1.00zM11.00,23.00h1.00v1.00h-1.00zM8.00,24.00h1.00v1.00h-1.00zM10.00,24.00h1.00v1.00h-1.00z" fill="#DC2626"/>
-        </g>
-        <text x="17" y="0" fill="#929292" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.6">PROFILE · VIZAG, IN</text>
-      </g>
-
-      <!-- Main Wordmark (optical dot kerning) -->
-      <text x="-2" y="64" fill="#EEEEEE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-2.0">whysooraj<tspan fill="#DC2626" dx="-1">.</tspan></text>
-
-      <!-- Role / school subtitle -->
-      <text x="0" y="96" fill="#D2D2D2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">CS student @ SRM University-AP</text>
-
-      <!-- Hairline accent rule -->
-      <rect x="0" y="114" width="32" height="2" rx="1" fill="#DC2626"/>
-      <rect x="40" y="114.5" width="216" height="1" fill="#292929"/>
+    <!-- Left minimal Pixer-style editorial stack -->
+    <g transform="translate(52, 66)">
+      <!-- whysooraj. in crisp baked Pixer pixel glyphs -->
+      <path d="M0.00,16.80h8.40v8.40h-8.40zM25.20,16.80h8.40v8.40h-8.40zM50.40,16.80h8.40v8.40h-8.40zM0.00,25.20h8.40v8.40h-8.40zM25.20,25.20h8.40v8.40h-8.40zM50.40,25.20h8.40v8.40h-8.40zM0.00,33.60h8.40v8.40h-8.40zM25.20,33.60h8.40v8.40h-8.40zM50.40,33.60h8.40v8.40h-8.40zM0.00,42.00h8.40v8.40h-8.40zM25.20,42.00h8.40v8.40h-8.40zM50.40,42.00h8.40v8.40h-8.40zM8.40,50.40h16.80v8.40h-16.80zM33.60,50.40h16.80v8.40h-16.80zM67.20,0.00h8.40v8.40h-8.40zM67.20,8.40h8.40v8.40h-8.40zM67.20,16.80h33.60v8.40h-33.60zM67.20,25.20h8.40v8.40h-8.40zM100.80,25.20h8.40v8.40h-8.40zM67.20,33.60h8.40v8.40h-8.40zM100.80,33.60h8.40v8.40h-8.40zM67.20,42.00h8.40v8.40h-8.40zM100.80,42.00h8.40v8.40h-8.40zM67.20,50.40h8.40v8.40h-8.40zM100.80,50.40h8.40v8.40h-8.40zM117.60,16.80h8.40v8.40h-8.40zM151.20,16.80h8.40v8.40h-8.40zM117.60,25.20h8.40v8.40h-8.40zM151.20,25.20h8.40v8.40h-8.40zM117.60,33.60h8.40v8.40h-8.40zM151.20,33.60h8.40v8.40h-8.40zM117.60,42.00h8.40v8.40h-8.40zM151.20,42.00h8.40v8.40h-8.40zM126.00,50.40h33.60v8.40h-33.60zM151.20,58.80h8.40v8.40h-8.40zM126.00,67.20h25.20v8.40h-25.20zM176.40,16.80h33.60v8.40h-33.60zM168.00,25.20h8.40v8.40h-8.40zM176.40,33.60h25.20v8.40h-25.20zM201.60,42.00h8.40v8.40h-8.40zM168.00,50.40h33.60v8.40h-33.60zM226.80,16.80h25.20v8.40h-25.20zM218.40,25.20h8.40v8.40h-8.40zM252.00,25.20h8.40v8.40h-8.40zM218.40,33.60h8.40v8.40h-8.40zM252.00,33.60h8.40v8.40h-8.40zM218.40,42.00h8.40v8.40h-8.40zM252.00,42.00h8.40v8.40h-8.40zM226.80,50.40h25.20v8.40h-25.20zM277.20,16.80h25.20v8.40h-25.20zM268.80,25.20h8.40v8.40h-8.40zM302.40,25.20h8.40v8.40h-8.40zM268.80,33.60h8.40v8.40h-8.40zM302.40,33.60h8.40v8.40h-8.40zM268.80,42.00h8.40v8.40h-8.40zM302.40,42.00h8.40v8.40h-8.40zM277.20,50.40h25.20v8.40h-25.20zM319.20,16.80h33.60v8.40h-33.60zM319.20,25.20h8.40v8.40h-8.40zM319.20,33.60h8.40v8.40h-8.40zM319.20,42.00h8.40v8.40h-8.40zM319.20,50.40h8.40v8.40h-8.40zM369.60,16.80h25.20v8.40h-25.20zM394.80,25.20h8.40v8.40h-8.40zM369.60,33.60h33.60v8.40h-33.60zM361.20,42.00h8.40v8.40h-8.40zM394.80,42.00h8.40v8.40h-8.40zM369.60,50.40h33.60v8.40h-33.60zM428.40,0.00h8.40v8.40h-8.40zM428.40,16.80h8.40v8.40h-8.40zM428.40,25.20h8.40v8.40h-8.40zM428.40,33.60h8.40v8.40h-8.40zM428.40,42.00h8.40v8.40h-8.40zM428.40,50.40h8.40v8.40h-8.40zM428.40,58.80h8.40v8.40h-8.40zM411.60,67.20h16.80v8.40h-16.80z" fill="#EEEEEE"/>
+      <path d="M445.20,50.40h8.40v8.40h-8.40z" fill="#DC2626"/>
 
       <!-- Focus line -->
-      <text x="0" y="140" fill="#929292" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.2">software · developer tools · systems</text>
+      <text x="0" y="106" fill="#929292" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.3">software · developer tools · systems</text>
 
       <!-- Subtle availability status -->
-      <g transform="translate(0, 178)">
+      <g transform="translate(0, 134)">
         <circle cx="3.5" cy="-3.5" r="3" fill="#DC2626"/>
-        <text x="14" y="0" fill="#B5B5B5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">open to SWE &amp; web development roles</text>
+        <text x="14" y="0" fill="#B5B5B5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">open to SWE &amp; web development roles</text>
       </g>
     </g>
   </g>
