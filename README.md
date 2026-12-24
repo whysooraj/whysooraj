@@ -1,33 +1,72 @@
-<pre>
-          |
-          |
-        .-+-.
-       / \ / \
-      |  o o  |    hey, i'm sooraj.
-       \ \_/ /     cs @ srm university-ap · vizag
-        '---'      open for swe / web dev / ai roles
-</pre>
+<p align="center">
+  <img src="assets/banner.svg" alt="whysooraj banner" width="100%" />
+</p>
 
-I build full-stack applications, developer tools, and systems that solve real problems. I care about performance, thoughtful engineering, and keeping things simple without cutting corners.
+<table>
+  <tr>
+    <td width="110" valign="middle" align="center">
+      <img src="assets/mark.svg" alt="whysooraj spider mark" width="88" />
+    </td>
+    <td valign="middle" align="center">
+      <img src="assets/spidey.svg" alt="colored ascii spider-man" width="260" />
+    </td>
+  </tr>
+</table>
 
-[portfolio](https://portfolio.sooraj.fun) · [blog](https://blog.whysooraj.is-a.dev) · [linkedin](https://linkedin.com/in/whysooraj) · [email](mailto:whysooraj.official@gmail.com)
+### introduction
+
+```text
+hey, i'm sooraj.
+
+CS student @ SRM University-AP.
+I build software, developer tools and systems.
+
+Interested in backend engineering, web development,
+developer infrastructure and understanding how
+things work under the hood.
+
+currently open to SWE / web development opportunities.
+```
 
 ---
 
-### selected work
+### currently building
 
-| project | what it does | stack |
-| :--- | :--- | :--- |
-| [laya](https://github.com/whysooraj/laya-file-organizer) | local-first file organizer that cleans cluttered folders in sub-35ms without cloud uploads | python · desktop · cli |
-| [chessbrilliants](https://github.com/whysooraj/chess-brilliant-counter) | scans chess.com history to surface and replay every brilliant move without a paywall | typescript · stockfish · web |
-| [dev-context](https://github.com/whysooraj/dev-context) | persistent project memory with session handoffs and full-text search for coding agents | node · sqlite · fts5 · mcp |
-| [spotify roaster](https://spoti-roast.vercel.app) | connects to your listening history and generates shareable roasts of your music taste | react · spotify api · llm |
+- **[ag-pi](https://github.com/whysooraj/ag-pi)** — engineering harness focused on execution, tool orchestration, and recovery.
+- **[dev-context](https://github.com/whysooraj/dev-context)** — persistent project memory and structured session handoffs for coding agents.
 
 ---
 
-### stack
+### selected projects
 
-`typescript` · `react` · `node.js` · `python` · `sqlite` · `mcp` · `vercel` · `github`
+<table>
+  <tr>
+    <td width="30%"><b><a href="https://github.com/whysooraj/ag-pi">ag-pi</a></b><br><sub><code>typescript · cli · agents</code></sub></td>
+    <td width="70%">engineering harness for reliable execution and recovery across long-running coding tasks.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/whysooraj/dev-context">dev-context</a></b><br><sub><code>node · sqlite · fts5 · mcp</code></sub></td>
+    <td>persistent context layer with decision logs and full-text search so agents never start blind.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/whysooraj/CodeWeaver">CodeWeaver</a></b><br><sub><code>node · proxy · apis</code></sub></td>
+    <td>API compatibility proxy bridging different model providers and client tool schemas.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/whysooraj/laya-file-organizer">Laya</a></b><br><sub><code>python · desktop · cli</code></sub></td>
+    <td>local-first file organizer that categorizes cluttered folders in sub-35ms without cloud uploads.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://spoti-roast.vercel.app">Spotify Roaster</a></b><br><sub><code>react · spotify api · llm</code></sub></td>
+    <td>connects to your listening history and generates sharp, shareable roasts of your music taste.</td>
+  </tr>
+</table>
+
+---
+
+### toolbox
+
+`typescript` · `javascript` · `python` · `react` · `node.js` · `sqlite` · `git` · `linux`
 
 ---
 
@@ -35,16 +74,29 @@ I build full-stack applications, developer tools, and systems that solve real pr
 
 <p align="left">
   <a href="https://github.com/whysooraj">
-    <img src="https://ghchart.rshah.org/dc2626/whysooraj" alt="whysooraj github contribution heatmap" width="100%" />
-  </a>
-</p>
-
-<p align="left">
-  <a href="https://github.com/whysooraj">
-    <img src="https://streak-stats.demolab.com?user=whysooraj&background=0c0c0c&border=222222&stroke=dc2626&ring=dc2626&fire=dc2626&currStreakNum=ededed&sideNums=ededed&currStreakLabel=dc2626&sideLabels=999999&dates=666666&border_radius=6&hide_border=false" alt="whysooraj github streak" />
+    <img src="https://ghchart.rshah.org/dc2626/whysooraj" alt="whysooraj github contribution graph" width="100%" />
   </a>
 </p>
 
 ---
 
-<sub>built from scratch · zero frameworks were harmed · — sooraj</sub>
+### beyond the terminal
+
+when i'm not coding:
+
+```text
+♟ chess
+🎧 music and headphones
+🎮 video games
+⌨ mechanical keyboards and gadgets
+```
+
+---
+
+### connect
+
+[portfolio](https://sooraj.fun) · [linkedin](https://linkedin.com/in/whysooraj) · [email](mailto:whysooraj.official@gmail.com)
+
+---
+
+<sub>with great code comes great responsibility.<br>— sooraj</sub>
