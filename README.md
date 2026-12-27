@@ -72,6 +72,12 @@ CS student @ SRM University-AP. i build software, developer tools, and systems �
 
 ---
 
+### latest writing
+
+- **[Blood Language: Hype vs. Reality, Why It's Fast, and Whether Rust Should Worry](https://blog.sooraj.fun/blog/exploring-blood-language/)** — deep dive into Blood (`v0.0.25`), call-site ownership, typed effects, and pre-alpha reality.
+
+---
+
 ### beyond the terminal
 
 - **chess** — playing on [chess.com/member/whysooraj](https://www.chess.com/member/whysooraj), blunders included.
