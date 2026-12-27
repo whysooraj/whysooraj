@@ -6,6 +6,14 @@
 
 CS student @ SRM University-AP. i build software, developer tools, and systems — mostly backend engineering, web apps, and developer infrastructure that stays simple under the hood.
 
+<a href="https://codetime.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://codetime.dev/api/widgets/status.svg?uid=38030&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://codetime.dev/api/widgets/status.svg?uid=38030&amp;theme=light" />
+    <img alt="CodeTime status" src="https://codetime.dev/api/widgets/status.svg?uid=38030&amp;theme=dark" />
+  </picture>
+</a>
+
 ---
 
 ### selected projects
