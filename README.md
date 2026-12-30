@@ -6,13 +6,7 @@
 
 CS student @ SRM University-AP. i build software, developer tools, and systems — mostly backend engineering, web apps, and developer infrastructure that stays simple under the hood.
 
-<a href="https://codetime.dev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://codetime.dev/api/widgets/calendar.svg?uid=38030&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://codetime.dev/api/widgets/calendar.svg?uid=38030&amp;theme=light" />
-    <img alt="CodeTime heatmap" src="https://codetime.dev/api/widgets/calendar.svg?uid=38030&amp;theme=dark" />
-  </picture>
-</a>
+[![CodeTime Badge](https://shields.jannchie.com/endpoint?style=flat&color=0284c7&url=https%3A%2F%2Fcodetime.dev%2Fv3%2Fusers%2Fshield%3Fuid%3D38030)](https://codetime.dev)
 
 ---
 
