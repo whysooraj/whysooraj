@@ -8,9 +8,9 @@ CS student @ SRM University-AP. i build software, developer tools, and systems â
 
 <a href="https://codetime.dev">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://codetime.dev/api/widgets/status.svg?uid=38030&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://codetime.dev/api/widgets/status.svg?uid=38030&amp;theme=light" />
-    <img alt="CodeTime status" src="https://codetime.dev/api/widgets/status.svg?uid=38030&amp;theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://codetime.dev/api/widgets/calendar.svg?uid=38030&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://codetime.dev/api/widgets/calendar.svg?uid=38030&amp;theme=light" />
+    <img alt="CodeTime heatmap" src="https://codetime.dev/api/widgets/calendar.svg?uid=38030&amp;theme=dark" />
   </picture>
 </a>
 
